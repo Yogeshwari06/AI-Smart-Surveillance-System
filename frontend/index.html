@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Smart Surveillance System</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header>
+        <h1>AI Smart Surveillance System</h1>
+        <p>Frontend UI with Flask backend and YOLOv8 + OpenCV AI support.</p>
+      </header>
+
+      <main>
+        <section class="panel">
+          <h2>Live Camera with Person Detection</h2>
+          <div class="status-row">
+            <span>Status:</span>
+            <strong id="status">Processing</strong>
+          </div>
+          <div class="video-wrapper">
+            <img id="videoStream" src="/video_feed" alt="Live video feed with person detection" />
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Backend API</h2>
+          <button id="checkApi">Check API Status</button>
+          <pre id="apiResponse">Press the button to connect to the Flask API.</pre>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
